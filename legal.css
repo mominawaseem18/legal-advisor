@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: black;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+/* LEFT SIDE */
+
+.left-side {
+  width: 60%;
+  background: black;
+}
+
+/* HEADER */
+
+.header {
+  background: #202020;
+  padding: 35px 30px; /* left/right kam kar diya */
+  display: flex;
+  align-items: center;
+  gap: 10px; /* 20px → 10px (ya 5px bhi kar sakte ho) */
+}
+
+.logo-circle {
+  width: 89px;
+  height: 89px;
+  border-radius: 50%;
+  background: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transform: translateY(-10px);
+}
+.logo-circle i {
+  font-size: 38px;
+  color: black;
+}
+
+.logo-text h1 {
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.logo-text p {
+  color: gray;
+  font-size: 22px;
+  margin-top: 12px;
+}
+
+/* BLACK SECTION */
+
+.empty-space {
+  height: 180px;
+  background: black;
+}
+
+/* MENU CARDS */
+
+.menu-box {
+  background: #4a4a4a;
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 35px 60px;
+
+  margin-bottom: 25px;
+
+  cursor: pointer;
+}
+
+.menu-box:hover {
+  background: #5a5a5a;
+}
+
+.menu-box h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.menu-box p {
+  font-size: 16px;
+}
+
+.menu-box i {
+  font-size: 48px;
+}
+
+/* RIGHT SIDE */
+
+.right-side {
+  width: 40%;
+}
+
+.right-side img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
